@@ -312,12 +312,10 @@ limitless.Tournament.get_pairings(id="64a347f1fa3294423e4e0d23")
 
 ```python
 [
-    {'round': 1, 'phase': 1, 'table': None, 'winner': -1, 'player1': 'peeoper'},
-    {'round': 1, 'phase': 1, 'table': None, 'winner': -1, 'player1': 'alexgames2'},
     {'round': 1, 'phase': 1, 'table': None, 'winner': -1, 'player1': 'splattydaddy'},
-    {'round': 1, 'phase': 1, 'table': None, 'winner': -1, 'player1': 'sirexcalibur205'},
     {'round': 1, 'phase': 1, 'table': None, 'winner': -1, 'player1': 'sheik'},
-    {'round': 1, 'phase': 1, 'table': None, 'winner': -1, 'player1': 'rosebuddrive'},
+    {'round': 1, 'phase': 1, 'table': 276, 'winner': 'lushelldo', 'player1': 'lushelldo'},
+    {'round': 1, 'phase': 1, 'table': 3, 'winner': 'ranghome', 'player1': 'ranghome', 'player2': 'raincandyluca'}
     # ...
 ]
 ```
