@@ -67,40 +67,40 @@ limitless.Tournament.get_details(id="64a347f1fa3294423e4e0d23")
 
 ```python
 {
-   "id":"64a347f1fa3294423e4e0d23",
-   "game":"VGC",
-   "format":"VGC23",
-   "name":"Nino Scarlet/Violet FF #70",
-   "date":"2023-07-15T13:00:00.000Z",
-   "players":574,
-   "organizer":{
-      "id":327,
-      "name":"NinoPokeBros"
-   },
-   "platform":"SWITCH",
-   "decklists":true,
-   "isPublic":true,
-   "isOnline":true,
-   "phases":[
-      {
-         "phase":1,
-         "type":"SWISS",
-         "rounds":9,
-         "mode":"BO3"
-      },
-      {
-         "phase":2,
-         "type":"SWISS",
-         "rounds":5,
-         "mode":"BO3"
-      },
-      {
-         "phase":3,
-         "type":"SINGLE_BRACKET",
-         "rounds":1,
-         "mode":"BO3"
-      }
-   ]
+  "id": "64a347f1fa3294423e4e0d23",
+  "game": "VGC",
+  "format": "VGC23",
+  "name": "Nino Scarlet/Violet FF #70",
+  "date": "2023-07-15T13:00:00.000Z",
+  "players": 574,
+  "organizer": {
+    "id": 327,
+    "name": "NinoPokeBros"
+  },
+  "platform": "SWITCH",
+  "decklists": true,
+  "isPublic": true,
+  "isOnline": true,
+  "phases": [
+    {
+      "phase": 1,
+      "type": "SWISS",
+      "rounds": 9,
+      "mode": "BO3"
+    },
+    {
+      "phase": 2,
+      "type": "SWISS",
+      "rounds": 5,
+      "mode": "BO3"
+    },
+    {
+      "phase": 3,
+      "type": "SINGLE_BRACKET",
+      "rounds": 1,
+      "mode": "BO3"
+    }
+  ]
 }
 ```
 
