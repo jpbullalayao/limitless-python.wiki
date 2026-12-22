@@ -26,36 +26,38 @@ limitless.Tournament.list(limit=100)
 ### Sample Response
 
 ```python
-[
-  {
-    "id": "694c36244500833d870174af",
-    "game": "POCKET",
-    "name": "Storms Xmas Eve Faceoff-$5",
-    "date": "2025-12-25T02:15:00.000Z",
-    "format": null,
-    "players": 113,
-    "organizerId": 30
-  },
-  {
-    "id": "6944549ce12a3ec47628a164",
-    "game": "POCKET",
-    "name": "Ericko x Soflo Circuit FULL ART 1-8th place!",
-    "date": "2025-12-24T20:00:00.000Z",
-    "format": null,
-    "players": 195,
-    "organizerId": 2505
-  },
-  {
-    "id": "6945c037ba66621ba08a41c1",
-    "game": "POCKET",
-    "name": "MLA Crew 🎅 Adons XMAS Box (10 $ + FA SERENA)",
-    "date": "2025-12-24T17:05:00.000Z",
-    "format": null,
-    "players": 284,
-    "organizerId": 2487
-  },
-  # ...
-]
+{
+  "data": [
+    {
+      "id": "694c36244500833d870174af",
+      "game": "POCKET",
+      "name": "Storms Xmas Eve Faceoff-$5",
+      "date": "2025-12-25T02:15:00.000Z",
+      "format": null,
+      "players": 113,
+      "organizerId": 30
+    },
+    {
+      "id": "6944549ce12a3ec47628a164",
+      "game": "POCKET",
+      "name": "Ericko x Soflo Circuit FULL ART 1-8th place!",
+      "date": "2025-12-24T20:00:00.000Z",
+      "format": null,
+      "players": 195,
+      "organizerId": 2505
+    },
+    {
+      "id": "6945c037ba66621ba08a41c1",
+      "game": "POCKET",
+      "name": "MLA Crew 🎅 Adons XMAS Box (10 $ + FA SERENA)",
+      "date": "2025-12-24T17:05:00.000Z",
+      "format": null,
+      "players": 284,
+      "organizerId": 2487
+    },
+    # ...
+  ]
+}
 ```
 
 ## [Get tournament details](https://docs.limitlesstcg.com/developer/tournaments.html#get-tournaments-id-details)
@@ -81,6 +83,7 @@ limitless.Tournament.get_details(id="64a347f1fa3294423e4e0d23")
   "decklists": true,
   "isPublic": true,
   "isOnline": true,
+  "multideck": false,
   "phases": [
     {
       "phase": 1,
@@ -112,7 +115,8 @@ limitless.Tournament.get_standings(id="64a347f1fa3294423e4e0d23")
 ### Sample Response
 
 ```python
-[
+{
+  "data": [
     {
         "name": "marcofiero",
         "country": "IT",
@@ -300,7 +304,8 @@ limitless.Tournament.get_standings(id="64a347f1fa3294423e4e0d23")
         "drop": null
     },
     # ...
-]
+  ]
+}
 ```
 
 ## [Get tournament pairings](https://docs.limitlesstcg.com/developer/tournaments.html#get-tournaments-id-pairings)
@@ -311,11 +316,13 @@ limitless.Tournament.get_pairings(id="64a347f1fa3294423e4e0d23")
 ### Sample Response
 
 ```python
-[
-    {'round': 1, 'phase': 1, 'table': None, 'winner': -1, 'player1': 'splattydaddy'},
-    {'round': 1, 'phase': 1, 'table': None, 'winner': -1, 'player1': 'sheik'},
-    {'round': 1, 'phase': 1, 'table': 276, 'winner': 'lushelldo', 'player1': 'lushelldo'},
-    {'round': 1, 'phase': 1, 'table': 3, 'winner': 'ranghome', 'player1': 'ranghome', 'player2': 'raincandyluca'}
+{
+  "data": [
+    {'round': 1, 'phase': 1, 'table': None, 'winner': -1, 'player1': 'splattydaddy', 'games': {}},
+    {'round': 1, 'phase': 1, 'table': None, 'winner': -1, 'player1': 'sheik', 'games': {}},
+    {'round': 1, 'phase': 1, 'table': 276, 'winner': 'lushelldo', 'player1': 'lushelldo', 'games': {}},
+    {'round': 1, 'phase': 1, 'table': 3, 'winner': 'ranghome', 'player1': 'ranghome', 'player2': 'raincandyluca', 'games': {}}
     # ...
-]
+  ]
+}
 ```
